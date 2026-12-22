@@ -33,14 +33,24 @@
 
 I own the first three repositories. The two MCP servers belong to [@rstierli](https://github.com/rstierli), who maintains and releases them; I contribute code, bug reports, and testing against live appliances. A [weekly workflow](.github/workflows/update-stats.yml) reads the counts from the GitHub API.
 
+## Technical Expertise
+
+| Domain | Working knowledge |
+| :-- | :-- |
+| **Architecture** | WAN and SD-WAN, BGP and route policy, OSPF, MPLS L2VPN/L3VPN, EVPN/VXLAN, data center and cloud interconnect |
+| **Platforms** | Juniper, Cisco, Fortinet, VeloCloud, Cato, Check Point, and whatever else real networks accumulate over time |
+| **Security** | Firewall policy, IPsec, SASE, secrets handling, software supply chain |
+| **Automation and AI** | Python, Ansible, Terraform, REST and JSON-RPC APIs, MCP servers |
+| **Tool building** | Rust, PTY behavior, parsing, terminal UX, release packaging, documentation |
+
 ## Projects I Maintain
 
 ### [PrismTTY](https://github.com/inxbit/prismtty)
 
 <p>
-  <a href="https://crates.io/crates/prismtty"><img alt="PrismTTY version on crates.io" src="https://img.shields.io/crates/v/prismtty?style=flat-square&labelColor=0b111e&color=53d8e8"></a>
-  <a href="https://github.com/inxbit/prismtty/actions/workflows/ci.yml"><img alt="PrismTTY CI status" src="https://img.shields.io/github/actions/workflow/status/inxbit/prismtty/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b111e"></a>
-  <a href="https://github.com/inxbit/prismtty/blob/main/LICENSE"><img alt="PrismTTY license" src="https://img.shields.io/github/license/inxbit/prismtty?style=flat-square&labelColor=0b111e&color=5b6b84"></a>
+  <a href="https://crates.io/crates/prismtty"><img alt="PrismTTY version on crates.io" src="https://img.shields.io/crates/v/prismtty?style=flat-square&labelColor=1d2a3f&color=53d8e8"></a>
+  <a href="https://github.com/inxbit/prismtty/actions/workflows/ci.yml"><img alt="PrismTTY CI status" src="https://img.shields.io/github/actions/workflow/status/inxbit/prismtty/ci.yml?branch=main&style=flat-square&label=CI&labelColor=1d2a3f"></a>
+  <a href="https://github.com/inxbit/prismtty/blob/main/LICENSE"><img alt="PrismTTY license" src="https://img.shields.io/github/license/inxbit/prismtty?style=flat-square&labelColor=1d2a3f&color=5b6b84"></a>
 </p>
 
 Fast terminal output highlighting for network devices and Unix systems, built to make dense CLI output easier to scan during real network engineering work. Wrap one shell with `ptty /bin/zsh`, then use `ssh`, `telnet`, or a console wrapper as usual.
@@ -63,9 +73,9 @@ brew install inxbit/tap/prismtty   # or: cargo install --locked prismtty
 ### [PingHue](https://github.com/inxbit/pinghue)
 
 <p>
-  <a href="https://pypi.org/project/pinghue/"><img alt="PingHue version on PyPI" src="https://img.shields.io/pypi/v/pinghue?style=flat-square&labelColor=0b111e&color=ffb454"></a>
-  <a href="https://github.com/inxbit/pinghue/actions/workflows/ci.yml"><img alt="PingHue CI status" src="https://img.shields.io/github/actions/workflow/status/inxbit/pinghue/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b111e"></a>
-  <a href="https://github.com/inxbit/pinghue/blob/main/LICENSE"><img alt="PingHue license" src="https://img.shields.io/github/license/inxbit/pinghue?style=flat-square&labelColor=0b111e&color=5b6b84"></a>
+  <a href="https://pypi.org/project/pinghue/"><img alt="PingHue version on PyPI" src="https://img.shields.io/pypi/v/pinghue?style=flat-square&labelColor=1d2a3f&color=ffb454"></a>
+  <a href="https://github.com/inxbit/pinghue/actions/workflows/ci.yml"><img alt="PingHue CI status" src="https://img.shields.io/github/actions/workflow/status/inxbit/pinghue/ci.yml?branch=main&style=flat-square&label=CI&labelColor=1d2a3f"></a>
+  <a href="https://github.com/inxbit/pinghue/blob/main/LICENSE"><img alt="PingHue license" src="https://img.shields.io/github/license/inxbit/pinghue?style=flat-square&labelColor=1d2a3f&color=5b6b84"></a>
 </p>
 
 Colored, concurrent ICMP/TCP ping monitoring for the terminal, built for maintenance windows, migrations, and quick reachability checks across many targets.
@@ -100,23 +110,27 @@ Elsewhere:
 An assistant that can read firewall logs or push policy needs the controls an engineer works under: a preview before the change, only the data the task requires, and a clear refusal when something does not line up. That is where most of my work on these servers goes.
 
 | Area | What I built or fixed | Merged PRs |
-| --- | --- | --- |
+| :-- | :-- | :-- |
 | **Deployment safeguards** | An install needs a finished preview first, and a policy package edited after its preview is refused. Partial policy updates are screened as the full policy they would produce. | FortiManager [#20](https://github.com/rstierli/fortimanager-mcp/pull/20), [#26](https://github.com/rstierli/fortimanager-mcp/pull/26), [#75](https://github.com/rstierli/fortimanager-mcp/pull/75) |
 | **Sensitive data masking** | Reversible masking of addresses, hostnames, and users in tool output, tokens resolved again on the way in, and an authentication tag so an altered token is refused. Ported to FortiManager. | FortiAnalyzer [#51](https://github.com/rstierli/fortianalyzer-mcp/pull/51), [#56](https://github.com/rstierli/fortianalyzer-mcp/pull/56), [#115](https://github.com/rstierli/fortianalyzer-mcp/pull/115); FortiManager [#39](https://github.com/rstierli/fortimanager-mcp/pull/39) |
-| **Credential protection** | Stored device credentials stripped from what the device tools return. | FortiManager [#51](https://github.com/rstierli/fortimanager-mcp/pull/51); FortiAnalyzer [#31](https://github.com/rstierli/fortianalyzer-mcp/pull/31) |
-| **Transport hardening** | HTTP mode refuses to start without a token, and request size and concurrency are bounded. | FortiAnalyzer [#25](https://github.com/rstierli/fortianalyzer-mcp/pull/25); FortiManager [#18](https://github.com/rstierli/fortimanager-mcp/pull/18), [#37](https://github.com/rstierli/fortimanager-mcp/pull/37) |
 | **MCP modernization** | Both servers ported to the MCP Python SDK 2.0 `MCPServer` API, plus opt-in stateless Streamable HTTP. | FortiAnalyzer [#114](https://github.com/rstierli/fortianalyzer-mcp/pull/114); FortiManager [#92](https://github.com/rstierli/fortimanager-mcp/pull/92), [#27](https://github.com/rstierli/fortimanager-mcp/pull/27) |
 | **Async reliability** | Log searches polled to completion before the fetch, which stopped search-slot exhaustion on FortiAnalyzer 7.6.7. Bounded task spawns, and blocking I/O moved off the event loop. | FortiAnalyzer [#18](https://github.com/rstierli/fortianalyzer-mcp/pull/18), [#33](https://github.com/rstierli/fortianalyzer-mcp/pull/33); FortiManager [#19](https://github.com/rstierli/fortimanager-mcp/pull/19) |
+
+<details>
+<summary>Show more: credential protection, transport hardening, network automation, testing and CI/CD</summary>
+
+| Area | What I built or fixed | Merged PRs |
+| :-- | :-- | :-- |
+| **Credential protection** | Stored device credentials stripped from what the device tools return. | FortiManager [#51](https://github.com/rstierli/fortimanager-mcp/pull/51); FortiAnalyzer [#31](https://github.com/rstierli/fortianalyzer-mcp/pull/31) |
+| **Transport hardening** | HTTP mode refuses to start without a token, and request size and concurrency are bounded. | FortiAnalyzer [#25](https://github.com/rstierli/fortianalyzer-mcp/pull/25); FortiManager [#18](https://github.com/rstierli/fortimanager-mcp/pull/18), [#37](https://github.com/rstierli/fortimanager-mcp/pull/37) |
 | **Network automation** | Eleven device-level tools for interfaces and VLANs, DHCP, and wireless, staged through FortiManager. Pagination and policy hit totals that match the appliance. | FortiManager [#47](https://github.com/rstierli/fortimanager-mcp/pull/47); FortiAnalyzer [#17](https://github.com/rstierli/fortianalyzer-mcp/pull/17) |
 | **Testing and CI/CD** | `bandit` and `pip-audit` jobs, mypy in CI on both servers, Actions pinned to commit SHAs, and Dependabot. | FortiAnalyzer [#24](https://github.com/rstierli/fortianalyzer-mcp/pull/24), [#132](https://github.com/rstierli/fortianalyzer-mcp/pull/132), [#161](https://github.com/rstierli/fortianalyzer-mcp/pull/161); FortiManager [#91](https://github.com/rstierli/fortimanager-mcp/pull/91) |
 
+</details>
+
 ## Architecture-First Networking
 
-I design network architectures where routing, WAN, Unix systems, and automation meet. My work is about turning complex requirements, device output, and day-to-day network signals into something clear enough to reason about, document, test, and improve.
-
-Routing protocols are where networking gets interesting, and BGP is the part I enjoy most: BGP everywhere, but with deliberate policy, useful visibility, resilient WAN design, and architecture that can be explained when it matters.
-
-I care about architectural clarity: understanding the path, knowing why traffic behaves the way it does, and leaving networks easier to operate, troubleshoot, and evolve than I found them.
+I design network architectures where routing, WAN, Unix systems, and automation meet. Routing protocols are where networking gets interesting, and BGP is the part I enjoy most: BGP everywhere, but with deliberate policy, useful visibility, resilient WAN design, and architecture that can be explained when it matters.
 
 ```text
 route preference:
@@ -126,34 +140,11 @@ route preference:
   tools: boring enough to trust
 ```
 
-## Technical Expertise
-
-| Domain | Working knowledge |
-| --- | --- |
-| **Architecture** | WAN and SD-WAN, BGP and route policy, OSPF, MPLS L2VPN/L3VPN, EVPN/VXLAN, data center and cloud interconnect |
-| **Platforms** | Juniper, Cisco, Fortinet, VeloCloud, Cato, Check Point, and whatever else real networks accumulate over time |
-| **Security** | Firewall policy, IPsec, SASE, secrets handling, software supply chain |
-| **Automation and AI** | Python, Ansible, Terraform, REST and JSON-RPC APIs, MCP servers |
-| **Tool building** | Rust, PTY behavior, parsing, terminal UX, release packaging, documentation |
-
-<p>
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-CLI%20tooling-b7410e?style=flat-square&logo=rust&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-automation-3776ab?style=flat-square&logo=python&logoColor=white">
-  <img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-AI%20tooling-0b111e?style=flat-square&logo=modelcontextprotocol&logoColor=white">
-  <img alt="Ansible" src="https://img.shields.io/badge/Ansible-infrastructure-ee0000?style=flat-square&logo=ansible&logoColor=white">
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-network%20workflows-4eaa25?style=flat-square&logo=gnubash&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-release%20automation-2088ff?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="Homebrew" src="https://img.shields.io/badge/Homebrew-packaging-fbb040?style=flat-square&logo=homebrew&logoColor=111111">
-</p>
-
-## Architecture Bias
-
 - Make the path visible before making it clever.
 - Be the network janitor when needed: clean up stale assumptions, unclear policy, weak visibility, and designs that nobody can explain.
-- Build small tools that solve real network engineering problems.
-- Prefer safe defaults, clear documentation, and reproducible workflows.
 - Keep automation readable enough to trust during changes and incidents.
 - Treat polish as part of reliability, not decoration.
+- Leave networks easier to operate, troubleshoot, and evolve than I found them.
 
 ## Connect
 
