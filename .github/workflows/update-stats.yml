@@ -1,0 +1,49 @@
+name: Update stats
+
+# Refreshes the counts in README.md once a week. It commits only when a count
+# changed, uses the built-in token, and can write to this repository only.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-stats
+
+jobs:
+  update:
+    name: Refresh README counts
+    if: github.repository == 'inxbit/inxbit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Read counts from the GitHub API
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_stats.py
+
+      # The contents API signs the commit and rejects it if README.md changed
+      # since the checkout.
+      - name: Commit changed counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Counts are current."
+            exit 0
+          fi
+          jq -n \
+            --arg message "docs: refresh contribution counts" \
+            --arg sha "$(git rev-parse HEAD:README.md)" \
+            --rawfile content <(base64 -w0 README.md) \
+            '{message: $message, branch: "main", sha: $sha, content: $content}' |
+            gh api --method PUT "repos/${GITHUB_REPOSITORY}/contents/README.md" --input - --jq .commit.html_url
