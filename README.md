@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  Electronic Engineer and Senior Network Architect specializing in routing, WAN, telematics, and automation.<br>
-  I maintain terminal tools for network engineers and contribute to the MCP servers that connect AI assistants to Fortinet management platforms.
+  Electronic engineer by training, Senior Network Architect by trade.<br>
+  I design enterprise WANs and build open-source tools for the people who run them.<br>
+  I maintain PrismTTY and PingHue, and help connect AI assistants to FortiManager and FortiAnalyzer through MCP.
 </p>
 
 <p align="center">
