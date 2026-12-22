@@ -2,30 +2,34 @@
   <img src="assets/network-profile-banner.svg" alt="Terminal session showing a colorized BGP summary - Christian Dassy, senior network architect: routing, WAN, BGP everywhere, and automation" width="100%">
 </p>
 
+<h3 align="center">Electronic Engineer and Senior Network Architect</h3>
+
 <p align="center">
-  Electronic Engineer and Senior Network Architect specializing in<br>
-  routing, WAN, telematics, and automation across multi-vendor networks.<br>
-  I build open-source terminal tools for network engineers and contribute to<br>
-  MCP servers that connect AI assistants to network infrastructure.
+  Specializing in routing, WAN, telematics, and automation across multi-vendor networks.
 </p>
 
 <p align="center">
-  <a href="https://www.christiandassy.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-christiandassy.com-0b111e?style=flat-square"></a>
-  <a href="https://github.com/inxbit/prismtty"><img alt="PrismTTY" src="https://img.shields.io/badge/project-PrismTTY-53d8e8?style=flat-square&labelColor=0b111e"></a>
-  <a href="https://github.com/inxbit/pinghue"><img alt="PingHue" src="https://img.shields.io/badge/project-PingHue-ffb454?style=flat-square&labelColor=0b111e"></a>
-  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="Upstream: MCP servers" src="https://img.shields.io/badge/upstream-MCP%20servers-3ddc97?style=flat-square&labelColor=0b111e"></a>
-  <img alt="BGP everywhere" src="https://img.shields.io/badge/BGP-everywhere-7c3aed?style=flat-square&labelColor=0b111e">
+  I build open-source terminal tools for network engineers<br>
+  and contribute to MCP servers that connect AI assistants to network infrastructure.
+</p>
+
+<p align="center">
+  <a href="https://www.christiandassy.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f5f74?style=for-the-badge"></a>
+  <a href="https://github.com/inxbit/prismtty"><img alt="PrismTTY" src="https://img.shields.io/badge/PrismTTY-1f5f74?style=for-the-badge"></a>
+  <a href="https://github.com/inxbit/pinghue"><img alt="PingHue" src="https://img.shields.io/badge/PingHue-1f5f74?style=for-the-badge"></a>
+  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="MCP servers" src="https://img.shields.io/badge/MCP%20servers-1f5f74?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/christiandassy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f5f74?style=for-the-badge"></a>
 </p>
 
 ## Open Source at a Glance
 
-| Project | My role | What it does | Record |
-| --- | --- | --- | --- |
-| [PrismTTY](https://github.com/inxbit/prismtty) | Maintainer | Highlights live terminal output from network devices and Unix systems (Rust) | [<!--prismtty_releases-->70<!--/--> releases](https://github.com/inxbit/prismtty/releases) |
-| [PingHue](https://github.com/inxbit/pinghue) | Maintainer | Monitors many hosts at once over ICMP or TCP (Python) | [<!--pinghue_releases-->24<!--/--> releases](https://github.com/inxbit/pinghue/releases) |
-| [homebrew-tap](https://github.com/inxbit/homebrew-tap) | Maintainer | Homebrew formulae for both tools | `inxbit/tap` |
-| [FortiManager MCP](https://github.com/rstierli/fortimanager-mcp) | Contributor | Firewall policy, device, and template management from AI assistants | [<!--fmg_merged-->58<!--/--> of <!--fmg_total-->104<!--/--> merged PRs](https://github.com/rstierli/fortimanager-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Ainxbit) |
-| [FortiAnalyzer MCP](https://github.com/rstierli/fortianalyzer-mcp) | Contributor | Log analysis, reporting, and SOC workflows from AI assistants | [<!--faz_merged-->102<!--/--> of <!--faz_total-->157<!--/--> merged PRs](https://github.com/rstierli/fortianalyzer-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Ainxbit) |
+| Project | What it does | Role | Record |
+| :-- | :-- | :-- | :-- |
+| [**PrismTTY**](https://github.com/inxbit/prismtty) | Highlights live terminal output from network devices and Unix systems (Rust) | Maintainer | [<!--prismtty_releases-->70<!--/--> releases](https://github.com/inxbit/prismtty/releases) |
+| [**PingHue**](https://github.com/inxbit/pinghue) | Monitors many hosts at once over ICMP or TCP (Python) | Maintainer | [<!--pinghue_releases-->24<!--/--> releases](https://github.com/inxbit/pinghue/releases) |
+| [**homebrew-tap**](https://github.com/inxbit/homebrew-tap) | Homebrew formulae for both tools | Maintainer | `inxbit/tap` |
+| [**FortiManager MCP**](https://github.com/rstierli/fortimanager-mcp) | Firewall policy, device, and template management from AI assistants | Contributor | [<!--fmg_merged-->58<!--/--> of <!--fmg_total-->104<!--/--> merged PRs](https://github.com/rstierli/fortimanager-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Ainxbit) |
+| [**FortiAnalyzer MCP**](https://github.com/rstierli/fortianalyzer-mcp) | Log analysis, reporting, and SOC workflows from AI assistants | Contributor | [<!--faz_merged-->102<!--/--> of <!--faz_total-->157<!--/--> merged PRs](https://github.com/rstierli/fortianalyzer-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Ainxbit) |
 
 I own the first three repositories. The two MCP servers belong to [@rstierli](https://github.com/rstierli), who maintains and releases them; I contribute code, bug reports, and testing against live appliances. A [weekly workflow](.github/workflows/update-stats.yml) reads the counts from the GitHub API.
 
