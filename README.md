@@ -3,8 +3,10 @@
 </p>
 
 <p align="center">
-  Electronic Engineer and Senior Network Architect specializing in routing, WAN, telematics, and automation across multi-vendor networks.<br>
-  I build open-source terminal tools for network engineers and contribute to MCP servers that connect AI assistants to network infrastructure.
+  Electronic Engineer and Senior Network Architect specializing in<br>
+  routing, WAN, telematics, and automation across multi-vendor networks.<br>
+  I build open-source terminal tools for network engineers and contribute to<br>
+  MCP servers that connect AI assistants to network infrastructure.
 </p>
 
 <p align="center">
