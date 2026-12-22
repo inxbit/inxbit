@@ -3,16 +3,15 @@
 </p>
 
 <p align="center">
-  Electronic engineer by training, Senior Network Architect by trade.<br>
-  I design enterprise WANs and build open-source tools for the people who run them.<br>
-  I maintain PrismTTY and PingHue, and help connect AI assistants to FortiManager and FortiAnalyzer through MCP.
+  Electronic Engineer and Senior Network Architect specializing in routing, WAN, telematics, and automation across multi-vendor networks.<br>
+  I build open-source terminal tools for network engineers and contribute to MCP servers that connect AI assistants to network infrastructure.
 </p>
 
 <p align="center">
   <a href="https://www.christiandassy.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-christiandassy.com-0b111e?style=flat-square"></a>
   <a href="https://github.com/inxbit/prismtty"><img alt="PrismTTY" src="https://img.shields.io/badge/project-PrismTTY-53d8e8?style=flat-square&labelColor=0b111e"></a>
   <a href="https://github.com/inxbit/pinghue"><img alt="PingHue" src="https://img.shields.io/badge/project-PingHue-ffb454?style=flat-square&labelColor=0b111e"></a>
-  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="Upstream: Fortinet MCP servers" src="https://img.shields.io/badge/upstream-Fortinet%20MCP-3ddc97?style=flat-square&labelColor=0b111e"></a>
+  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="Upstream: MCP servers" src="https://img.shields.io/badge/upstream-MCP%20servers-3ddc97?style=flat-square&labelColor=0b111e"></a>
   <img alt="BGP everywhere" src="https://img.shields.io/badge/BGP-everywhere-7c3aed?style=flat-square&labelColor=0b111e">
 </p>
 
