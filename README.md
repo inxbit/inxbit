@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.christiandassy.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f5f74?style=for-the-badge"></a>
-  <a href="https://github.com/inxbit/prismtty"><img alt="PrismTTY" src="https://img.shields.io/badge/PrismTTY-1f5f74?style=for-the-badge"></a>
-  <a href="https://github.com/inxbit/pinghue"><img alt="PingHue" src="https://img.shields.io/badge/PingHue-1f5f74?style=for-the-badge"></a>
-  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="MCP servers" src="https://img.shields.io/badge/MCP%20servers-1f5f74?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/christiandassy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f5f74?style=for-the-badge"></a>
+  <a href="https://www.christiandassy.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-christiandassy.com-5b6b84?style=flat-square&labelColor=1d2a3f&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjOGZhM2JmJyBzdHJva2Utd2lkdGg9JzInPjxjaXJjbGUgY3g9JzEyJyBjeT0nMTInIHI9JzEwJy8%2BPHBhdGggZD0nTTIgMTJoMjBNMTIgMmMzIDMgNCA2LjUwMCA0IDEwcy0xIDctNCAxMGMtMy0zLTQtNi41MDAtNC0xMHMxLTcgNC0xMHonLz48L3N2Zz4%3D"></a>
+  <a href="https://github.com/inxbit/prismtty"><img alt="PrismTTY" src="https://img.shields.io/badge/project-PrismTTY-53d8e8?style=flat-square&labelColor=1d2a3f&logo=rust&logoColor=53d8e8"></a>
+  <a href="https://github.com/inxbit/pinghue"><img alt="PingHue" src="https://img.shields.io/badge/project-PingHue-ffb454?style=flat-square&labelColor=1d2a3f&logo=python&logoColor=ffb454"></a>
+  <a href="#ai-assisted-network-engineering-and-mcp"><img alt="MCP servers" src="https://img.shields.io/badge/upstream-MCP%20servers-52e8a8?style=flat-square&labelColor=1d2a3f&logo=modelcontextprotocol&logoColor=52e8a8"></a>
+  <a href="https://www.linkedin.com/in/christiandassy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-christiandassy-7c3aed?style=flat-square&labelColor=1d2a3f&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2E3OGJmYSc%2BPHBhdGggZD0nTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3onLz48L3N2Zz4%3D"></a>
 </p>
 
 ## Open Source at a Glance
